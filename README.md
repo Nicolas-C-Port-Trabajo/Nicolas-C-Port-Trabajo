@@ -54,11 +54,11 @@ Aplicación web en **PHP y MySQL** para digitalizar la administración de una co
 
 > El código público se está preparando con un esquema de base de datos y datos ficticios, porque el sistema original contiene información real de estudiantes.
 
-## Actualmente construyendo
+## Próximos pasos
 
-- Una API de turnos con **Spring Boot y PostgreSQL** como proyecto de práctica.
-- La versión pública y documentada del sistema de la cooperadora.
-- Mi portfolio personal y mi perfil profesional.
+- Profundizar **Spring Boot y PostgreSQL** con una API de turnos como proyecto de práctica.
+- Publicar la versión documentada del sistema de la cooperadora, con datos ficticios.
+- Armar mi portfolio personal y seguir sumando proyectos al repositorio.
 
 ## Contacto
 
